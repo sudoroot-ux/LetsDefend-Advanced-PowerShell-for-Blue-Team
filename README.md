@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Legacy source repository.** The maintained report now lives in the consolidated [LetsDefend portfolio — Advanced PowerShell for Blue Team](https://github.com/sudoroot-ux/LetsDefend/tree/main/labs/automation-and-scripting/advanced-powershell-for-blue-team). Original files and Git history are retained here for provenance.
+
 # Advanced PowerShell for Blue Team
 
 > **Portfolio consolidation:** The maintained technical analysis is now available in the [Blue Team Portfolio](https://github.com/sudoroot-ux/blue-team-portfolio/tree/main/security-automation/advanced-powershell). This repository preserves the original illustrated report and its history.
